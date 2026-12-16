@@ -89,7 +89,7 @@ class ChatAPIView(View):
             
             # Gemini API 설정
             genai.configure(api_key=settings.GEMINI_API_KEY)
-            model = genai.GenerativeModel('gemini-2.5-pro')
+            model = genai.GenerativeModel('gemini-3.5-flash-lite')
             
             system_prompt = """
 안녕하세요! 로또 번호 추천 챗봇입니다.
